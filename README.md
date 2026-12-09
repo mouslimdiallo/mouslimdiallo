@@ -13,7 +13,8 @@ Je partage ce que j'apprends en français sur [GandalSmart](https://gandalsmart.
 - Automatisation (Python, PowerShell, n8n) et outils IA
 
 ## 🚀 Projets à la une
-- **[HoBAC](https://github.com/mouslimdiallo/HoBACIoT)** : langage dédié (DSL) pour modéliser et générer des politiques de contrôle d'accès RBAC/XACML pour la maison intelligente. Projet de maîtrise (UQAR), objet d'un article scientifique.
+- **[HoBAC](https://github.com/mouslimdiallo/HoBACIoT)** : langage dédié (DSL) pour modéliser et générer des politiques de contrôle d'accès RBAC/XACML pour la maison intelligente. Projet de maîtrise (UQAR).
+  📄 Article : [*HoBACDSL: HoBAC-focused Access Control Domain Specific Language*](https://www.sciencedirect.com/science/article/pii/S1877050924017186), Procedia Computer Science, 2024 (accès libre).
 - **Lab Entra ID Governance** *(à venir)* : arrivées et départs automatisés, Entitlement Management, PIM et revues d'accès, documentés pas à pas.
 - **[Reconnaissance faciale](https://github.com/mouslimdiallo/FacenetModel)** : modèle FaceNet et classification, en Python.
 
